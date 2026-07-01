@@ -29,8 +29,4 @@ public class Todos {
         }
         return result;
     }
-
-    public Task[] searchResult() {
-        return result;
-    }
 }

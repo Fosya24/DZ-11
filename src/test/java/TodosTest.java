@@ -47,10 +47,11 @@ public class TodosTest {
         todos.add(epic);
         todos.add(meeting);
 
-        todos.search("Приложение НетоБанка");
+//        todos.search("Приложение НетоБанка");
 
         Task[] expected = {meeting};
-        Task[] actual = todos.searchResult();
+        Task[] actual = todos.search("Приложение НетоБанка");
+        ;
 
         Assertions.assertArrayEquals(expected, actual);
     }
@@ -73,10 +74,8 @@ public class TodosTest {
         todos.add(epic);
         todos.add(meeting);
 
-        todos.search("Хлеб");
-
         Task[] expected = {simpleTask, epic};
-        Task[] actual = todos.searchResult();
+        Task[] actual = todos.search("Хлеб");
 
         Assertions.assertArrayEquals(expected, actual);
     }
@@ -99,10 +98,8 @@ public class TodosTest {
         todos.add(epic);
         todos.add(meeting);
 
-        todos.search("123");
-
         Task[] expected = {};
-        Task[] actual = todos.searchResult();
+        Task[] actual = todos.search("123");
 
         Assertions.assertArrayEquals(expected, actual);
     }
